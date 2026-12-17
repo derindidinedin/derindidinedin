@@ -58,4 +58,4 @@
 ## ![](images/laurel.svg) find me
 
 ![](images/clover.svg) linkedin: [`derin-didinedin`](https://linkedin.com/in/derin-didinedin) <br>
-![](images/fish.svg) website: [`derindidinedin.com`](https://derindidinedin.com) _(coming soon)_
+![](images/fish.svg) website: [`derindidinedin.com`](https://derindidinedin.com) 
